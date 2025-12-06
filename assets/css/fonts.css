@@ -1,0 +1,14 @@
+@font-face {
+  font-family: SCHABO; /* set name */
+  src: url('/assets/fonts/SCHABO-Condensed.otf'); /* url of the font */
+}
+
+@font-face {
+  font-family: Gilroy;
+  src: url('/assets/fonts/Gilroy-UltraLight.ttf');
+}
+
+@font-face {
+  font-family: Druk Cyr;
+  src: url('/assets/fonts/DrukCyr-Medium.ttf');
+}
